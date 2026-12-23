@@ -68,6 +68,13 @@
   .cover-edit { display:flex; gap:12px; align-items:center; }
   .cover-edit .cover { width:72px; flex:none; border-radius:6px; overflow:hidden; font-size:11px; }
   .cover-edit .btns { display:flex; gap:6px; flex-wrap:wrap; }
+  @media (max-width:600px) { /* 핸드폰: 책 카드를 가로 3개로 */
+    header { padding:10px 12px; gap:8px; } main { padding:12px; }
+    .grid { grid-template-columns:repeat(3,1fr); gap:10px; }
+    .meta { padding:6px 7px; } .meta .t { font-size:12px; } .meta .a { font-size:11px; }
+    .badge { font-size:10px; padding:1px 6px; } .stars { font-size:10px; letter-spacing:0; }
+    .cover { font-size:11px; }
+  }
   .err { color:var(--danger); font-size:13px; margin-top:6px; }
 </style>
 </head>
